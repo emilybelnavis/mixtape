@@ -1,0 +1,4 @@
+# GitHub Linguist language statistics: include Swift only, excluding build tools.
+* linguist-vendored
+*.swift -linguist-vendored
+/tools/** linguist-vendored

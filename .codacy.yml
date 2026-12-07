@@ -1,0 +1,10 @@
+---
+# Codacy include_paths override exclusions, so list only Swift source roots.
+exclude_paths:
+  - "**"
+include_paths:
+  - "*.swift"
+  - "Mixtape/**.swift"
+  - "MixtapeTests/**.swift"
+  - "Scripts/**.swift"
+  - ".circleci/**.swift"

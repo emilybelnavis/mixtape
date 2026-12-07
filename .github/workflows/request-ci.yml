@@ -1,0 +1,24 @@
+name: Request CircleCI
+on:
+  issue_comment:
+    types: [created]
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+concurrency:
+  group: circleci-pr-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  request:
+    if: github.event.issue.pull_request && github.event.comment.body == '/ci'
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Authorize and dispatch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CIRCLE_TOKEN: ${{ secrets.CIRCLECI_TRIGGER_TOKEN }}
+        run: swift .circleci/request-ci.swift

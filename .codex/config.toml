@@ -1,0 +1,10 @@
+[agents]
+max_threads = 3
+
+[agents.mixtape_researcher]
+description = "Investigate a bounded question or review a change without edits."
+config_file = "agents/researcher.toml"
+
+[agents.mixtape_worker]
+description = "Implement a bounded component in assigned files."
+config_file = "agents/worker.toml"

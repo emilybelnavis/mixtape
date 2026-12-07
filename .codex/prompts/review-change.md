@@ -1,0 +1,1 @@
+Review the requested change for correctness, SwiftUI and platform compatibility, privacy, dependency licensing, accessibility, and regression risk. Prioritize actionable findings with file and line references. Distinguish observed defects from unverified assumptions.

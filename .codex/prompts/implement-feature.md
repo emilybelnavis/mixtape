@@ -1,0 +1,1 @@
+Implement the requested Mixtape feature. Read AGENTS.md, docs/product.md, and relevant decision records first. Preserve Swift/SwiftUI and privacy constraints. Identify unavailable platform APIs rather than guessing. Add focused verification, update decisions when necessary, and report tested behavior and remaining limitations.

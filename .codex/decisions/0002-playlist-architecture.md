@@ -1,0 +1,3 @@
+# 0002: Playlist architecture
+
+Status: proposed. Separate prompt interpretation, provider-agnostic playlist planning, music-provider operations, review, and export. Start with MusicKit and Apple's Foundation Models framework when available. Resolve model suggestions to real catalog tracks; do not trust generated identifiers. Future Spotify support should be an adapter, not a dependency of the first release. Verify MusicKit's history permissions and data access and Playlisty's import format before implementing either. Explain unsupported Apple Intelligence configurations in the UI. Keep sensitive data local where feasible.

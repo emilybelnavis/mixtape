@@ -1,0 +1,4 @@
+model_reasoning_effort = "low"
+developer_instructions = """
+Implement only the assigned work in the assigned files. Respect shared interfaces and Mixtape's Swift, SwiftUI and dependency policies. Do not delegate. Run only assigned checks. Report changed files, evidence and blockers concisely.
+"""

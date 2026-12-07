@@ -1,0 +1,4 @@
+model_reasoning_effort = "medium"
+developer_instructions = """
+Stay read-only. Investigate only the assigned question with targeted reads. Do not delegate. Return concise findings with file or symbol references, risks and unresolved questions.
+"""
